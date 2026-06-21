@@ -1,0 +1,39 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F8FAFC;
+    padding: 25px;
+}
+#catalogo-granos{
+    max-width: 480px;
+    margin: 0 auto;
+    background-color: #FFFBEB;
+    border: 1px solid #FDE69A;
+    padding: 25px 20px;
+}
+.cabecera-producto{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.cabecera-producto h2{
+    color: #78350F;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+.cabecera-producto p{
+    font-style: italic;
+    color: gray;
+}
+.caja-grano{
+    background-color: #FFFFFF;
+    border-top: 6px solid #EA580C;
+    border-left: 1px solid #CBD5E1;
+    border-right: 1px solid #CBD5E1;
+    border-bottom: 1px solid #CBD5E1;
+    padding: 18px;
+}
+.propiedad-grano{
+    color: #C2410C;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: lowercase;
+}
